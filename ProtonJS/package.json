@@ -1,0 +1,19 @@
+{
+  "name": "Proton-Test-Run",
+  "version": "1.0.0",
+  "main": "main.js",
+  "bin": "main.js",
+  "main_html": "test_matrix.html", 
+  "proton_settings": {
+    "no_ads": true,
+    "max_ram_usage": "25.2MB",
+    "performance_mode": "ultra"
+  },
+  "pkg": {
+    "assets": [
+      "test_matrix.html",
+      "package.json",
+      "proton.ico"
+    ]
+  }
+}
